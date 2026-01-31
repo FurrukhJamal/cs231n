@@ -1,0 +1,10 @@
+**/*.zip
+MovingMNIST/
+Slides/
+data/
+**/datasets/
+**/build/
+**/data/
+**/pretrained_model/
+**/exp/
+**/simclr/
